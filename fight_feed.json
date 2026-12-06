@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T07:20:21+09:00",
+  "updated": "2026-12-07T07:22:10+09:00",
   "promotions": [
     { "id": "blackcombat", "name": "블랙컴뱃", "short": "BC", "domestic": true, "color": "D7261E",
       "youtubeID": "UC_IYjiKaQBPq-K1Iq4sM-UQ", "youtubeHandle": "blackcombat",
@@ -20,6 +20,7 @@
       "youtubeID": "UCiormkBf3jm6mfb7k0yPbKA", "youtubeHandle": "ONEChampionship", "site": "https://www.onefc.com/events/" }
   ],
   "events": [
+    {"id": "afc-philippines-2026", "promotion": "afc", "title": "AFC 필리핀 대회", "start": "2026-12-09T18:00:00+09:00", "timeTBA": true, "venue": "발표 예정", "city": "필리핀", "broadcast": null, "ticketURL": null, "card": ["김상욱 출전 (상대 미발표)", "송영재 출전 (상대 미발표)"], "note": "AFC 첫 필리핀 대회. 아시아 정상급 선수 출전 예정"},
     {"id": "one-tic-42", "promotion": "one", "title": "ONE Friday Fights 182 & The Inner Circle 42", "start": "2026-12-11T20:30:00+09:00", "timeTBA": false, "venue": "룸피니 복싱 스타디움", "city": "태국 방콕", "broadcast": "watch.onefc.com", "ticketURL": null, "card": ["메인 · 탕카이 vs 엥흐오르길 바타르후 (페더급 MMA 타이틀)", "코메인 · 조나단 디 벨라 vs 왕쥔광 (스트로급 킥복싱 타이틀)", "아지즈 칼림 vs 이스잠 람란 (스트로급 킥복싱)", "송차이노이 끼앗송릿 vs 리프딘 마스도르 (아톰급 무에타이)", "조한 가잘리 vs 조한 에스투피냔 (플라이급 무에타이 · 재대결)"], "note": "ONE 174 상하이 대회 취소로 타이틀전 2경기가 방콕으로 이동"},
     {"id": "ufc-335", "promotion": "ufc", "title": "UFC 335: 올리베이라 vs 로페스", "start": "2026-12-13T11:00:00+09:00", "timeTBA": false, "venue": "T-모바일 아레나", "city": "미국 라스베이거스", "broadcast": "티빙", "ticketURL": "https://www.axs.com/events/1583428/ufc-335-tickets", "card": ["메인 · 찰스 올리베이라 vs 디에고 로페스 (라이트급 BMF 타이틀)", "코메인 · 알렉스 페레이라 vs 세르게이 파블로비치 (헤비급)", "브랜던 모레노 vs 찰스 존슨 (플라이급)", "데미안 피나스 vs 크리스토퍼 에버트 (라이트헤비급)", "카일러 필립스 vs 에신 유잉 (밴텀급)"], "schedule": ["얼리 프렐림 07:00 · 프렐림 09:00 · 메인카드 11:00"], "note": "2026년 UFC 마지막 대회. 수수르카예프 발 골절로 에버트 대체, 바버 vs 주디스 취소"},
     {"id": "one-ff-183", "promotion": "one", "title": "ONE Friday Fights 183 & The Inner Circle 43", "start": "2026-12-18T20:30:00+09:00", "timeTBA": true, "venue": "룸피니 복싱 스타디움", "city": "태국 방콕", "broadcast": "watch.onefc.com · 유튜브", "ticketURL": null, "card": ["메인 · 니코 카릴로 vs 나빌 아난 (페더급 무에타이 타이틀 · 재대결)", "프라잔차이 PK.샌차이 vs 알리프 소르 데차판 (스트로급 무에타이 통합 타이틀)"], "note": null},
